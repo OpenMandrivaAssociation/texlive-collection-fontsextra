@@ -1,5 +1,5 @@
 %global tl_name collection-fontsextra
-%global tl_revision 78246
+%global tl_revision 79823
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
@@ -92,6 +92,7 @@ Requires:	texlive(cm-unicode)
 Requires:	texlive(cmathbb)
 Requires:	texlive(cmbright)
 Requires:	texlive(cmexb)
+Requires:	texlive(cmgraded)
 Requires:	texlive(cmll)
 Requires:	texlive(cmpica)
 Requires:	texlive(cmsrb)
